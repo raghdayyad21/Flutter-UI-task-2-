@@ -20,14 +20,7 @@ class RowExample extends StatelessWidget {
         body: Column(
           mainAxisAlignment: MainAxisAlignment.spaceEvenly,
           children: [
-            // CircleAvatar(
-            //   radius: 100,
-            //   child: Padding(
-            //     padding: const EdgeInsets.only(top: 150.0),
-            //     child: Text('Ahmed'),
-            //   ),
-            //   backgroundImage: AssetImage('images/profile.jpg'),
-            // ),
+          
             Column(
               spacing: 20,
               children: [
@@ -55,13 +48,13 @@ class RowExample extends StatelessWidget {
                     ),
                     shape: BoxShape.circle,
                     image: DecorationImage(
-                      image: AssetImage('images/profile.jpg'),
+                      image: AssetImage('images/student1.jpg'),
                       fit: BoxFit.cover,
                     ),
                   ),
                 ),
                 Text(
-                  'Sami Abudallah',
+                  'Ahmad Ayyad',
                   style: TextStyle(
                     fontSize: 20,
                     shadows: [Shadow(color: Colors.grey, blurRadius: 6)],
@@ -78,7 +71,33 @@ class RowExample extends StatelessWidget {
                 children: [
                   Image.asset('images/fac.png', width: 30, height: 30),
                   Text(
-                    'www.Facebok.com/samiAbdallah',
+                    'www.Facebok.com/ahmadayyad21',
+                    style: TextStyle(
+                      color: const Color.fromRGBO(28, 58, 83, 1),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+            Container(
+              padding: EdgeInsets.symmetric(vertical: 6),
+              color: const Color(0xD4F1D571),
+              child: Row(
+                spacing: 8,
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                Container(
+                  width: 30,
+                  height: 30,
+                  decoration: BoxDecoration(
+              shape: BoxShape.circle,
+              image: DecorationImage(image:AssetImage('images/instaram.png'),
+              fit: BoxFit.cover
+              ),
+             ),
+                             )  ,
+                  Text(
+                    'www.instagram.com/ahmadayyad21',
                     style: TextStyle(
                       color: const Color.fromRGBO(28, 58, 83, 1),
                     ),
@@ -93,9 +112,18 @@ class RowExample extends StatelessWidget {
                 spacing: 10,
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
-                  Image.asset('images/fac.png', width: 30, height: 30),
+                  Container(
+                  width: 30,
+                  height: 30,
+                  decoration: BoxDecoration(
+              shape: BoxShape.circle,
+              image: DecorationImage(image:AssetImage('images/linkedin.png'),
+              fit: BoxFit.cover
+              ),
+              ),
+                             ),
                   Text(
-                    'www.Facebok.com/samiAbdallah',
+                    'www.linkedin.com/ahmadayyad21',
                     style: TextStyle(
                       color: const Color.fromRGBO(28, 58, 83, 1),
                     ),
@@ -103,43 +131,68 @@ class RowExample extends StatelessWidget {
                 ],
               ),
             ),
-            //in , instagram , call , location
-            //contact with me  >> button
-            // Row(
-            //   mainAxisAlignment: MainAxisAlignment.spaceEvenly,
-            //   children: [
-            //     Column(
-            //       children: [
-            //         Icon(Icons.call, color: Colors.blue),
-            //         Text("call"),
-            //       ],
-            //     ),
-            //     Column(
-            //       children: [
-            //         Icon(Icons.send, color: Colors.blue),
-            //         Text("Route"),
-            //       ],
-            //     ),
-            //     Column(
-            //       children: [
-            //         Icon(Icons.share, color: Colors.blue),
-            //         Text("send"),
-            //       ],
-            //     ),
-            //   ],
-            // ),
+            Container(
+              padding: EdgeInsets.symmetric(vertical: 10),
+              color: const Color(0xD4F1D571),
+              child: Row(
+                spacing: 10,
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  Container(
+                  width: 30,
+                  height: 30,
+                  decoration: BoxDecoration(
+              shape: BoxShape.circle,
+              image: DecorationImage(image:AssetImage('images/whatsapp.png'),
+              fit: BoxFit.cover
+              ),
+              ),
+                             ),
+                  Text(
+                    '0595252833',
+                    style: TextStyle(
+                      color: const Color.fromRGBO(28, 58, 83, 1),
+                    ),
+                  ),
+                ],
+              ),
+            ), 
+              Container(
+              padding: EdgeInsets.symmetric(vertical: 10),
+              color: const Color(0xD4F1D571),
+              child: Row(
+                spacing: 10,
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  Container(
+                  width: 30,
+                  height: 30,
+                  decoration: BoxDecoration(
+              shape: BoxShape.circle,
+              image: DecorationImage(image:AssetImage('images/location.png'),
+              fit: BoxFit.cover
+              ),
+              ),
+                             ),
+                  Text(
+                    'Gaza - ramall',
+                    style: TextStyle(
+                      color: const Color.fromRGBO(28, 58, 83, 1),
+                    ),
+                  ),
+                ],
+              ),
+            ),
 
-            //IconButton , ElevatedButton
-            // ElevatedButton(
-            //   onPressed: () {},
-            //   style: ButtonStyle(),
-            //   child: Text('Contact Me', style: TextStyle(color: Colors.amber)),
-            // ),
+            //in , instagram , call , location
+          
             TextButton(
               onPressed: () {},
               child: Text(
                 'Contact Me',
                 style: TextStyle(color: const Color.fromRGBO(2, 48, 85, 1)),
+                
+        
               ),
 
               style: TextButton.styleFrom(
@@ -155,4 +208,5 @@ class RowExample extends StatelessWidget {
       ),
     );
   }
+
 }
